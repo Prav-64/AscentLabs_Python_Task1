@@ -1,12 +1,9 @@
 # Magic 8-Ball : Decide Your Fate!
 
 A desktop Magic 8-Ball application built with Python and Tkinter. Type a yes/no question, shake the 8-ball, and get one of the 20 classic answers rendered inside the triangle window.
----
 
 <img width="443" height="688" alt="image" src="https://github.com/user-attachments/assets/4e317551-38df-4d3d-8e13-4d048ce44d76" />
 
-
----
 ## Features
 - **Custom Inverted Triangle Text Fitting:** Automatically wraps and scales all 20 classic responses so they fit cleanly inside the 8-ball window without clipping.
 - **Smart Re-Shake Prompt:** Displays a **Shake Again** button and guidance prompt whenever the 8-ball returns an uncertain or neutral reply.
