@@ -1,7 +1,11 @@
 # Magic 8-Ball : Decide Your Fate!
 
 A desktop Magic 8-Ball application built with Python and Tkinter. Type a yes/no question, shake the 8-ball, and get one of the 20 classic answers rendered inside the triangle window.
+---
 
+<img width="443" height="688" alt="image" src="https://github.com/user-attachments/assets/4e317551-38df-4d3d-8e13-4d048ce44d76" />
+
+---
 ## Features
 - **Custom Inverted Triangle Text Fitting:** Automatically wraps and scales all 20 classic responses so they fit cleanly inside the 8-ball window without clipping.
 - **Smart Re-Shake Prompt:** Displays a **Shake Again** button and guidance prompt whenever the 8-ball returns an uncertain or neutral reply.
@@ -34,15 +38,22 @@ pip install pillow
 
 ## Sample Run
 ```text
+(.venv) PS C:\Users\Prav64\PycharmProjects\AscentLabs_Python_Task1> python main.py
 === Magic 8-Ball Started ===
-Question: Will I ace my Python project?
-Magic 8-Ball: It is decidedly so
+Question: Should I eat non-veg today?
+Magic 8-Ball: Reply hazy, try again
 
-Question: Should I take a break right now?
-Magic 8-Ball: Cannot predict now
-
-Question: Should I shake again?
+Question: Should I eat veg only today?
 Magic 8-Ball: Without a doubt
+
+Question: Tofu and veggies?
+Magic 8-Ball: Without a doubt
+
+Question: condiments?
+Magic 8-Ball: Yes
+
+Question: cold drinks?
+Magic 8-Ball: Very doubtful
 
 Question: quit
 Exiting Magic 8-Ball. Goodbye!
